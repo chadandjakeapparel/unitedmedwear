@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <circle cx="120" cy="96" r="72" fill="none" stroke="#4a3b78" stroke-width="18"/>
+  <path d="M120 70 V122 M94 96 H146" stroke="#c8463f" stroke-width="14" stroke-linecap="round"/>
+  <text x="120" y="222" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="3" text-anchor="middle" fill="#0f1d2e">LOGO 08</text>
+</svg>

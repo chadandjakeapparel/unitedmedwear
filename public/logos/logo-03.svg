@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect x="50" y="26" width="140" height="140" rx="22" fill="#9e2a2f"/>
+  <path d="M120 70 V122 M94 96 H146" stroke="#1c2f55" stroke-width="14" stroke-linecap="round"/>
+  <text x="120" y="222" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="3" text-anchor="middle" fill="#0f1d2e">LOGO 03</text>
+</svg>

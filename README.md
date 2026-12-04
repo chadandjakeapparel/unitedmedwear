@@ -23,6 +23,10 @@ npm run dev
   sizes live in `garments.tsx`; logo handling runs entirely in the browser
   in `logo-processing.ts`.
 - White coat ceremony back-scheduler: `src/components/ceremony-planner.tsx`
+- Group orders (`/order`): logo choices, coat styles and sizes live in
+  `src/content/order.ts`, with logo files in `public/logos/`. Roster import
+  and validation are in `src/components/order/roster.ts`; the order
+  spreadsheet and email are built in `src/components/order/order-export.ts`.
 - Quote form: `src/components/quote-form.tsx`. There is no backend yet; it
   opens a pre-filled email to the quote inbox.
 

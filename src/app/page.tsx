@@ -1,14 +1,13 @@
-import { ButtonMark } from "@/components/button-mark";
+import Link from "next/link";
 import { CeremonyPlanner } from "@/components/ceremony-planner";
 import { CoatStudio } from "@/components/coat-studio";
 import { QuoteForm } from "@/components/quote-form";
+import { SiteFooter, SiteHeader } from "@/components/site-chrome";
 import { DesignStudio } from "@/components/studio/design-studio";
 import { StudioProvider } from "@/components/studio/studio-context";
 import {
   audiences,
-  business,
   lineItems,
-  navLinks,
   processSteps,
   programFeatures,
 } from "@/content/site";
@@ -16,26 +15,7 @@ import {
 export default function Home() {
   return (
     <>
-      <header className="site-header">
-        <div className="container header-inner">
-          <a aria-label={`${business.name} home`} className="wordmark" href="#top">
-            <ButtonMark className="wordmark-mark" />
-            <span>
-              United <em>Medwear</em>
-            </span>
-          </a>
-          <nav aria-label="Primary" className="header-nav">
-            {navLinks.map((link) => (
-              <a href={link.href} key={link.href}>
-                {link.label}
-              </a>
-            ))}
-          </nav>
-          <a className="button button-small" href="#quote">
-            Request a quote
-          </a>
-        </div>
-      </header>
+      <SiteHeader />
 
       <main id="main-content">
         <StudioProvider>
@@ -283,6 +263,9 @@ export default function Home() {
                 lead times and next steps. Logo files and rosters can follow
                 later.
               </p>
+              <Link className="order-cta" href="/order">
+                Outfitting a whole department or class? Use the group order form →
+              </Link>
             </div>
             <QuoteForm />
           </div>
@@ -290,31 +273,7 @@ export default function Home() {
         </StudioProvider>
       </main>
 
-      <footer className="site-footer">
-        <div className="container footer-inner">
-          <div className="care-label">
-            <ButtonMark className="care-label-mark" />
-            <p className="mono">
-              {business.legalName}
-              <br />
-              Lab coats · Scrubs · Embroidery
-              <br />
-              Wear with pride. Launder often.
-            </p>
-          </div>
-          <nav aria-label="Footer" className="footer-nav">
-            {navLinks.map((link) => (
-              <a href={link.href} key={link.href}>
-                {link.label}
-              </a>
-            ))}
-            <a href="#quote">Request a quote</a>
-          </nav>
-          <p className="footer-copy mono">
-            © {new Date().getFullYear()} {business.legalName}
-          </p>
-        </div>
-      </footer>
+      <SiteFooter />
     </>
   );
 }

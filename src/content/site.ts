@@ -10,11 +10,11 @@ export const business = {
 };
 
 export const navLinks = [
-  { href: "#outfit", label: "Who we outfit" },
-  { href: "#line", label: "The line" },
-  { href: "#studio", label: "Design studio" },
-  { href: "#process", label: "Process" },
-  { href: "#ceremonies", label: "Ceremonies" },
+  { href: "/#outfit", label: "Who we outfit" },
+  { href: "/#line", label: "The line" },
+  { href: "/#studio", label: "Design studio" },
+  { href: "/#ceremonies", label: "Ceremonies" },
+  { href: "/order", label: "Group orders" },
 ];
 
 export const audiences = [
