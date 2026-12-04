@@ -35,3 +35,24 @@ npm run dev
 ```bash
 npm run verify
 ```
+
+## Order management (admin + customer order pages)
+
+Group orders submitted at `/order` are saved to Postgres. Each customer gets a
+private link (`/order/<token>`) where they can track status, message United
+Medwear, and edit their details and roster until the order reaches
+*In production*. Staff manage everything at `/admin`.
+
+Setup in the Vercel project:
+
+1. **Storage → Create Database → Neon (Postgres)** and connect it to the
+   project. This adds `DATABASE_URL`. Tables are created automatically on
+   first use.
+2. **Settings → Environment Variables → `ADMIN_PASSWORD`**: one shared staff
+   password. Changing it signs everyone out.
+3. Redeploy.
+
+Until both are set, the order form falls back to downloading the
+spreadsheet and opening an email, and `/admin` shows these steps.
+
+Local development: `DATABASE_URL=postgres://… ADMIN_PASSWORD=… npm run dev`.
